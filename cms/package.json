@@ -1,0 +1,32 @@
+{
+  "dependencies": {
+    "bcryptjs": "^3.0.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.0",
+    "mysql2": "^3.11.3"
+  },
+  "description": "Custom CMS backend for the SKD India corporate website \u2014 Node.js + Express + MySQL, JWT auth, React admin panel served at /admin.",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "src/server.js",
+  "name": "skd-india-cms",
+  "private": true,
+  "scripts": {
+    "dev": "node src/server.js",
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js",
+    "start": "node src/server.js",
+    "test:api": "node scripts/test-api.js",
+    "test:admin": "node scripts/verify-admin.mjs"
+  },
+  "type": "commonjs",
+  "version": "1.0.0",
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}
